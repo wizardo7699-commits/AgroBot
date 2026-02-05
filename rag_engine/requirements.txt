@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+sentence-transformers
+google-generativeai
+python-dotenv
+pypdf
+numpy
+pandas
